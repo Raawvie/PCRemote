@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+desktop/build/
+desktop/dist/
+desktop/*.spec
+
+# Android / Gradle
+.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local helper, never uploaded
+upload_to_github.bat
